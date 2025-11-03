@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite">
+  <test thread-count="5" parallel="tests" name="Test1">
+  <parameter name="bname" value="chrome"></parameter>
+  <parameter name="ml" value="Tester123"></parameter>
+  <parameter name="ps" value="selenium"></parameter>
+  <parameter name="fn" value="python"></parameter>
+  <parameter name="ln" value="developer"></parameter>
+  <parameter name="mn" value="1234567890"></parameter>
+  <parameter name="np" value="develop123"></parameter>
+    <classes>
+      <class name="testNGTutorial.TaskTestNg">
+      <methods>
+      <include name ="verifyLogin"></include>
+      </methods>
+      </class>
+    </classes>
+  </test> <!-- Test -->
+  <test thread-count="5" parallel="tests" name="Test2">
+  <parameter name="bname" value="firefox"></parameter>
+  <parameter name="ml" value="abcdef"></parameter>
+  <parameter name="ps" value="test"></parameter>
+  <parameter name="fn" value="1234567"></parameter>
+  <parameter name="ln" value="423563432"></parameter>
+  <parameter name="mn" value="000000000"></parameter>
+  <parameter name="np" value="325357568"></parameter>
+    <classes>
+      <class name="testNGTutorial.TaskTestNg">
+      <methods>
+      <include name ="verifyLogin"></include>
+      </methods>
+      </class>
+    </classes>
+  </test> <!-- Test -->
+   <test thread-count="5" parallel="tests" name="Test3">
+  <parameter name="bname" value="firefox"></parameter>
+  <parameter name="fn" value="1234567"></parameter>
+  <parameter name="ln" value="423563432"></parameter>
+  <parameter name="mn" value="000000000"></parameter>
+  <parameter name="np" value="325357568"></parameter>
+    <classes>
+      <class name="testNGTutorial.TaskTestNg">
+      <methods>
+      <include name ="createNewAccount"></include>
+      </methods>
+      </class>
+    </classes>
+  </test> <!-- Test -->
+   <test thread-count="5" parallel="tests" name="Test4">
+  <parameter name="bname" value="chrome"></parameter>
+  <parameter name="fn" value="vasu"></parameter>
+  <parameter name="ln" value="devan"></parameter>
+  <parameter name="mn" value="8778107155"></parameter>
+  <parameter name="np" value="vasu123"></parameter>
+    <classes>
+      <class name="testNGTutorial.TaskTestNg">
+      <methods>
+      <include name ="createNewAccount">
+      </include>
+      
+      </methods>
+      </class>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="Test1(failed)">
+    <parameter name="bname" value="chrome"/>
+    <classes>
+      <class name="testNGTutorial.RahulShettyApplication">
+        <methods>
+          <include name="launch"/>
+          <include name="title"/>
+          <include name="alert"/>
+          <include name="checkBox"/>
+          <include name="frame"/>
+          <include name="mouseHover"/>
+          <include name="currentURL"/>
+          <include name="dropDown"/>
+          <include name="radioButton"/>
+          <include name="webTable"/>
+          <include name="frameHandling"/>
+        </methods>
+      </class> <!-- testNGTutorial.RahulShettyApplication -->
+    </classes>
+  </test> <!-- Test1(failed) -->
+  <test thread-count="5" parallel="tests" name="Test2(failed)">
+    <parameter name="bname" value="firefox"/>
+    <classes>
+      <class name="testNGTutorial.RahulShettyApplication">
+        <methods>
+          <include name="launch"/>
+          <include name="title"/>
+          <include name="alert"/>
+          <include name="checkBox"/>
+          <include name="frame"/>
+          <include name="mouseHover"/>
+          <include name="currentURL"/>
+          <include name="dropDown"/>
+          <include name="radioButton"/>
+          <include name="webTable"/>
+          <include name="frameHandling"/>
+        </methods>
+      </class> <!-- testNGTutorial.RahulShettyApplication -->
+    </classes>
+  </test> <!-- Test2(failed) -->
+</suite> <!-- Failed suite [Suite] -->
